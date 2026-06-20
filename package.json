@@ -1,0 +1,12 @@
+{
+  "name": "team-intro-tech",
+  "version": "1.0.0",
+  "description": "Protected tech company landing page powered by Node.js.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}

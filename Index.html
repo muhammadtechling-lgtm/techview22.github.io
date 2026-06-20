@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TechASP | Team Intro</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page-wrapper">
+    <header class="header">
+      <div class="brand">
+        <div class="brand-mark"><span>TI</span></div>
+        <div>
+          <p style="margin:0;font-weight:700;">Team Intro</p>
+          <p style="margin:0;color:#94a3b8;font-size:.9rem;">Your Tech Company</p>
+        </div>
+      </div>
+      <nav class="nav-links">
+        <a href="#slide1">Slide 1</a>
+        <a href="#slide2">Slide 2</a>
+        <a href="/logout">Logout</a>
+      </nav>
+    </header>
+
+    <!-- SLIDE 1: Tech Introduction -->
+    <section class="slide" id="slide1">
+      <div class="slide-container">
+        <div class="slide-content-left">
+          <h1>TechASP</h1>
+          <p class="slide-subtitle">Discover our digital solutions built for modern teams and enterprises.</p>
+          <div class="stats-grid">
+            <div class="stat-box">
+              <div class="stat-number">20+</div>
+              <div class="stat-label">Years of Experience</div>
+            </div>
+            <div class="stat-box">
+              <div class="stat-number">60%</div>
+              <div class="stat-label">Growth Rate</div>
+            </div>
+            <div class="stat-box">
+              <div class="stat-number">91%</div>
+              <div class="stat-label">Client Satisfaction</div>
+            </div>
+            <div class="stat-box">
+              <div class="stat-number">3.5x</div>
+              <div class="stat-label">ROI Average</div>
+            </div>
+          </div>
+          <div class="slide-buttons">
+            <button class="btn-primary" onclick="openPopup('popup1')">Learn More</button>
+            <button class="btn-secondary" onclick="openPopup('popup2')">Contact Us</button>
+          </div>
+        </div>
+        <div class="slide-visual">
+          <div class="visual-card">
+            <div class="card-badge">Featured</div>
+            <h3>Our Excellence</h3>
+            <p>Building trust through innovation and quality delivery</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 2: Meet the Team -->
+    <section class="slide" id="slide2">
+      <div class="slide-container-table">
+        <h1>Meet the Team TechASP</h1>
+        <p class="slide-subtitle">Our talented professionals driving innovation and excellence</p>
+        <table class="team-table">
+          <thead>
+            <tr>
+              <th>Name</th>
+              <th>Title</th>
+              <th>Department</th>
+              <th>Email</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Muhammad</td>
+              <td>CEO & Founder</td>
+              <td>Backend</td>
+              <td><a href="mailto:email@domain.com">email@domain.com</a></td>
+            </tr>
+            <tr>
+              <td>Hasnain</td>
+              <td>UI Design Head</td>
+              <td>UI/UX</td>
+              <td><a href="mailto:email@domain.com">email@domain.com</a></td>
+            </tr>
+            <tr>
+              <td>Abdullah</td>
+              <td>Frontend Head</td>
+              <td>Frontend</td>
+              <td><a href="mailto:email@domain.com">email@domain.com</a></td>
+            </tr>
+            <tr>
+              <td>Maheen</td>
+              <td>QA Assistant</td>
+              <td>QA</td>
+              <td><a href="mailto:email@domain.com">email@domain.com</a></td>
+            </tr>
+            <tr>
+              <td>Shameer</td>
+              <td>Dev Ops</td>
+              <td>DevOps</td>
+              <td><a href="mailto:email@domain.com">email@domain.com</a></td>
+            </tr>
+            <tr>
+              <td>Asad</td>
+              <td>Frontend Dev</td>
+              <td>Frontend</td>
+              <td><a href="mailto:email@domain.com">email@domain.com</a></td>
+            </tr>
+            <tr>
+              <td>Qurat-ul-Ain</td>
+              <td>Sales Worker</td>
+              <td>Sales Department</td>
+              <td><a href="mailto:email@domain.com">email@domain.com</a></td>
+            </tr>
+            <tr>
+              <td>Hammad</td>
+              <td>Backend Dev</td>
+              <td>Backend</td>
+              <td><a href="mailto:email@domain.com">email@domain.com</a></td>
+            </tr>
+          </tbody>
+        </table>
+        <div class="slide-buttons">
+          <button class="btn-primary" onclick="openPopup('popup3')">Contact Team</button>
+          <button class="btn-secondary" onclick="openPopup('popup4')">View Profiles</button>
+        </div>
+      </div>
+    </section>
+
+    <footer id="contact">
+      © 2026 Team Intro. All rights reserved. Protected by Node.js authentication.
+    </footer>
+  </div>
+
+  <!-- POPUPS -->
+  <div class="popup" id="popup0">
+    <div class="popup-content">
+      <span class="close" onclick="closePopup('popup0')">&times;</span>
+      <h2>Welcome to Team Intro</h2>
+      <p>This site is protected and displays your tech company slides with secure access.</p>
+      <button class="btn-primary" onclick="closePopup('popup0')">Continue</button>
+    </div>
+  </div>
+
+  <div class="popup" id="popup1">
+    <div class="popup-content">
+      <span class="close" onclick="closePopup('popup1')">&times;</span>
+      <h2>Learn More About Us</h2>
+      <p>With over 20 years of experience in digital transformation, we deliver cutting-edge solutions tailored to your business needs.</p>
+      <button class="btn-primary" onclick="closePopup('popup1')">Close</button>
+    </div>
+  </div>
+
+  <div class="popup" id="popup2">
+    <div class="popup-content">
+      <span class="close" onclick="closePopup('popup2')">&times;</span>
+      <h2>Get in Touch</h2>
+      <p>Contact our team today to discuss how we can help accelerate your digital transformation journey.</p>
+      <button class="btn-primary" onclick="closePopup('popup2')">Close</button>
+    </div>
+  </div>
+
+  <div class="popup" id="popup3">
+    <div class="popup-content">
+      <span class="close" onclick="closePopup('popup3')">&times;</span>
+      <h2>Contact Our Team</h2>
+      <p>Reach out to our talented professionals to discuss your project, inquiries, or collaboration opportunities.</p>
+      <button class="btn-primary" onclick="closePopup('popup3')">Close</button>
+    </div>
+  </div>
+
+  <div class="popup" id="popup4">
+    <div class="popup-content">
+      <span class="close" onclick="closePopup('popup4')">&times;</span>
+      <h2>View Team Profiles</h2>
+      <p>Learn more about each team member's expertise, experience, and contributions to our success.</p>
+      <button class="btn-primary" onclick="closePopup('popup4')">Close</button>
+    </div>
+  </div>
+
+  <script>
+    function openPopup(popupId) {
+      const popup = document.getElementById(popupId);
+      if (popup) {
+        popup.classList.add('show');
+      }
+    }
+
+    function closePopup(popupId) {
+      const popup = document.getElementById(popupId);
+      if (popup) {
+        popup.classList.remove('show');
+      }
+    }
+
+    // Close popup when clicking outside
+    window.addEventListener('click', (event) => {
+      if (event.target.classList.contains('popup')) {
+        event.target.classList.remove('show');
+      }
+    });
+
+    // Show welcome popup on page load
+    window.addEventListener('load', () => {
+      setTimeout(() => openPopup('popup0'), 400);
+    });
+  </script>
+</body>
+</html>
